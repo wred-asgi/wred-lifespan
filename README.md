@@ -1,7 +1,7 @@
 # wred-lifespan
 
 Async startup and shutdown hooks for Wred, through one function:
-`lifespan_application`. Requires Python 3.11+, Wred 0.14–0.15, and an asyncio ASGI
+`lifespan_application`. Requires Python 3.11+, Wred 0.14–0.16, and an asyncio ASGI
 server such as Uvicorn.
 
 Install from PyPI:
